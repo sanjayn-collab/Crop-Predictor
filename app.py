@@ -4,7 +4,7 @@ import requests
 import joblib
 from sklearn.ensemble import RandomForestClassifier
 
-# ==========================================
+# ========================================== 
 # PAGE CONFIGURATION
 # ==========================================
 st.set_page_config(page_title="Smart Agriculture IoT", page_icon="🌾", layout="centered")
