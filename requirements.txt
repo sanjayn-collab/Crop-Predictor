@@ -1,5 +1,6 @@
 streamlit
-pandas
-scikit-learn
-requests
 joblib
+pandas
+numpy
+requests
+scikit-learn==1.4.2
