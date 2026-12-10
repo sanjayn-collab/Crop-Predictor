@@ -27,7 +27,7 @@ def load_model():
         return joblib.load("karnataka_crop_model.pkl")
     except Exception:
         # Fallback: train directly from CSV if .pkl has a scikit-learn version mismatch
-        df = pd.read_csv("karnataka_crop_dataset.csv")  # Update filename if different
+        df = pd.read_csv("crop_dataset.csv")  # Update filename if different
         X = df[["N", "P", "K", "temperature", "humidity", "rainfall"]]
         y = df["label"]  # Update target column name if different
         rf = RandomForestClassifier(n_estimators=100, random_state=42)
